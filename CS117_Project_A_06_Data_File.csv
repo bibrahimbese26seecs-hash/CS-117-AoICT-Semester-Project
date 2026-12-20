@@ -1,0 +1,18 @@
+order_item_id,order_id,student_id,department,order_date,pickup_time,pickup_hour,payment_method,order_status,item_name,category,quantity,unit_price_pkr,total_price_pkr
+OI001,O001,S001,SEECS,2026-12-01,12:15,12,Cash,Picked Up,Chicken Sandwich,Meals,1,450,450
+OI002,O001,S001,SEECS,2026-12-01,12:15,12,Cash,Picked Up,Fresh Juice,Drinks,2,180,360
+OI003,O002,S002,NBS,2026-12-01,12:30,12,Card,Completed,Zinger Burger,Meals,1,550,550
+OI004,O002,S002,NBS,2026-12-01,12:30,12,Card,Completed,French Fries,Snacks,1,200,200
+OI005,O003,S003,SADA,2026-12-02,13:00,13,Online,Completed,Chicken Biryani,Meals,1,380,380
+OI006,O003,S003,SADA,2026-12-02,13:00,13,Online,Completed,Water Bottle,Drinks,2,80,160
+OI007,O004,S004,NSHS,2026-12-02,13:15,13,Cash,Ready for Pickup,Club Sandwich,Meals,1,500,500
+OI008,O005,S005,SCME,2026-12-03,12:45,12,Card,Picked Up,Tea,Drinks,2,100,200
+OI009,O005,S005,SCME,2026-12-03,12:45,12,Card,Picked Up,Chicken Sandwich,Meals,1,450,450
+OI010,O006,S006,SNS,2026-12-03,14:00,14,Online,Preparing,Cold Coffee,Drinks,1,250,250
+OI011,O006,S006,SNS,2026-12-03,14:00,14,Online,Preparing,Chocolate Muffin,Bakery,2,160,320
+OI012,O007,S007,SMME,2026-12-04,12:30,12,Cash,Completed,Chicken Biryani,Meals,2,380,760
+OI013,O008,S008,SEECS,2026-12-04,13:00,13,Card,Ready for Pickup,French Fries,Snacks,2,200,400
+OI014,O009,S009,NBS,2026-12-05,12:15,12,Online,Preparing,Club Sandwich,Meals,1,500,500
+OI015,O009,S009,NBS,2026-12-05,12:15,12,Online,Preparing,Fresh Juice,Drinks,1,180,180
+OI016,O010,S010,SADA,2026-12-05,13:15,13,Online,Ready for Pickup,Mango Shake,Drinks,1,250,250
+OI017,O010,S010,SADA,2026-12-05,13:15,13,Online,Ready for Pickup,Lays Masala,Snacks,2,80,160
